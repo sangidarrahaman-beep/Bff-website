@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Friend Forever</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #ffffff;
+      text-align: center;
+    }
+    header {
+      padding: 60px 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 25px;
+      margin: 20px 0;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+    .card h2 {
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+    }
+    .card p {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    footer {
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.2);
+      font-size: 0.9rem;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      background: #ffd369;
+      color: #333;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+    }
+    button:hover {
+      transform: scale(1.05);
+      background: #ffb703;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hey, My Best Friend 💙</h1>
+    <p>This website is made just for you</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>Why You’re Special</h2>
+      <p>
+        You’re not just my best friend, you’re my safe place, my laughter partner,
+        and the person who understands me without explanation. Life feels easier
+        with you around.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Our Friendship</h2>
+      <p>
+        From random talks to serious moments, every memory with you is valuable.
+        No matter where life takes us, our friendship will always stay strong.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>A Message for You</h2>
+      <p>
+        Thank you for being you. I’m always here for you, just like you’re always
+        there for me. Best friends forever — no matter what.
+      </p>
+      <button onclick="alert('Best Friend Forever! 💫')">Click Me</button>
+    </div>
+  </section>
+
+  <footer>
+    Made with 💙 for my Boy BFF
+  </footer>
+</body>
+</html>
